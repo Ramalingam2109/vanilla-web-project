@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML/CSS Learning Journey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <style>
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .dark .gradient-text {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Progress bar animation */
+        @keyframes progress {
+            from { width: 0%; }
+        }
+        
+        .progress-bar {
+            animation: progress 2s ease-out forwards;
+        }
+        
+        /* Smooth transitions */
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold gradient-text">Portfolio</a>
+            <div class="flex items-center gap-6">
+                <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
+                    <span id="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex flex-col items-center justify-center px-6 pt-24 pb-16">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <h1 class="text-5xl md:text-7xl font-bold gradient-text leading-tight">
+                My HTML/CSS Learning Journey
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400">
+                6 projects mastering web fundamentals
+            </p>
+            <div class="inline-flex items-center gap-2 px-6 py-3 bg-purple-600 dark:bg-purple-500 text-white rounded-full text-sm font-semibold">
+                ✨ Pure CSS • No JavaScript
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 gradient-text">Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Project 1: Clothes Landing Page -->
+                <div class="group relative">
+                    <a href="./clothes/index.html" class="block">
+                        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden h-full transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-200 dark:border-gray-700">
+                            <!-- Image placeholder - replace with actual image -->
+                            <div class="h-64 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center relative overflow-hidden">
+                                <img src="./clothes/images/oswaldo-ibanez-1NPUmTaiMeg-unsplash.jpg" 
+                                     alt="Clothes Landing Page" 
+                                     class="w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                                     onerror="this.style.display='none'">
+                                <span class="absolute text-white text-6xl font-bold">👕</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Clothes Landing Page</h3>
+                                <p class="text-gray-600 dark:text-gray-300 mb-4 text-sm">E-commerce clothing store with product showcase</p>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-xs">Pure HTML</span>
+                                    <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-xs">CSS Grid</span>
+                                    <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-xs">Responsive</span>
+                                </div>
+                                <div class="text-purple-600 dark:text-purple-400 text-sm font-semibold">
+                                    View Project →
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 2: Coffee Landing Page -->
+                <div class="group relative">
+                    <a href="./coffee/index.html" class="block">
+                        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden h-full transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-200 dark:border-gray-700">
+                            <!-- Image placeholder - replace with actual image -->
+                            <div class="h-64 bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center relative overflow-hidden">
+                                <img src="./coffee/images/pexels-nao-triponez-129207.jpg" 
+                                     alt="Coffee Landing Page" 
+                                     class="w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                                     onerror="this.style.display='none'">
+                                <span class="absolute text-white text-6xl font-bold">☕</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Coffee Shop Landing</h3>
+                                <p class="text-gray-600 dark:text-gray-300 mb-4 text-sm">Elegant coffee shop website with menu showcase</p>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-xs">Pure HTML</span>
+                                    <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-xs">Flexbox</span>
+                                    <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-xs">Responsive</span>
+                                </div>
+                                <div class="text-purple-600 dark:text-purple-400 text-sm font-semibold">
+                                    View Project →
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 3: Furniture Landing Page -->
+                <div class="group relative">
+                    <a href="./furniture/index.html" class="block">
+                        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden h-full transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-200 dark:border-gray-700">
+                            <!-- Image placeholder - replace with actual image -->
+                            <div class="h-64 bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center relative overflow-hidden">
+                                <img src="./furniture/images/daniil-silantev-1P6AnKDw6S8-unsplash-removebg-preview.png" 
+                                     alt="Furniture Landing Page" 
+                                     class="w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                                     onerror="this.style.display='none'">
+                                <span class="absolute text-white text-6xl font-bold">🪑</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Furniture Store</h3>
+                                <p class="text-gray-600 dark:text-gray-300 mb-4 text-sm">Modern furniture e-commerce landing page</p>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-xs">Pure HTML</span>
+                                    <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-xs">CSS Grid</span>
+                                    <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-xs">Responsive</span>
+                                </div>
+                                <div class="text-purple-600 dark:text-purple-400 text-sm font-semibold">
+                                    View Project →
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Project 4: Saloon Landing Page -->
+                <div class="group relative">
+                    <a href="./saloon/index.html" class="block">
+                        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden h-full transform transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-200 dark:border-gray-700">
+                            <!-- Image placeholder - replace with actual image -->
+                            <div class="h-64 bg-gradient-to-br from-indigo-400 to-purple-500 flex items-center justify-center relative overflow-hidden">
+                                <img src="./saloon/images/jakob-owens-lkMJcGDZLVs-unsplash.jpg" 
+                                     alt="Saloon Landing Page" 
+                                     class="w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                                     onerror="this.style.display='none'">
+                                <span class="absolute text-white text-6xl font-bold">💇</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Saloon Elite</h3>
+                                <p class="text-gray-600 dark:text-gray-300 mb-4 text-sm">Barbershop website with services showcase</p>
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-xs">Pure HTML</span>
+                                    <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-xs">Flexbox</span>
+                                    <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-xs">Responsive</span>
+                                </div>
+                                <div class="text-purple-600 dark:text-purple-400 text-sm font-semibold">
+                                    View Project →
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Progress -->
+    <section class="py-20 px-6 bg-gray-50 dark:bg-gray-800/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 gradient-text">Learning Progress</h2>
+            
+            <div class="space-y-8">
+                <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex justify-between items-center mb-3">
+                        <h3 class="text-lg font-semibold text-gray-800 dark:text-white">CSS Grid & Flexbox</h3>
+                        <span class="text-sm text-gray-600 dark:text-gray-400">70%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full progress-bar" style="width: 70%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex justify-between items-center mb-3">
+                        <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Responsive Design</h3>
+                        <span class="text-sm text-gray-600 dark:text-gray-400">85%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full progress-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex justify-between items-center mb-3">
+                        <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Advanced Layouts</h3>
+                        <span class="text-sm text-gray-600 dark:text-gray-400">90%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full progress-bar" style="width: 90%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 gradient-text">Skills Mastered</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl mb-2">📐</div>
+                    <h3 class="font-semibold text-gray-800 dark:text-white">CSS Grid</h3>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl mb-2">📦</div>
+                    <h3 class="font-semibold text-gray-800 dark:text-white">Flexbox</h3>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl mb-2">📱</div>
+                    <h3 class="font-semibold text-gray-800 dark:text-white">Responsive</h3>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+                    <div class="text-4xl mb-2">🎨</div>
+                    <h3 class="font-semibold text-gray-800 dark:text-white">Pure CSS</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-gray-50 dark:bg-gray-800/50 border-t border-gray-200 dark:border-gray-700">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-600 dark:text-gray-400 text-sm">
+                Built with pure HTML & CSS ✨ | <span class="gradient-text font-semibold">No JavaScript</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Script -->
+    <script>
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const htmlRoot = document.getElementById('html-root');
+        
+        // Check for saved theme preference or default to light mode
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        
+        if (currentTheme === 'dark') {
+            htmlRoot.classList.add('dark');
+            themeIcon.textContent = '☀️';
+        } else {
+            htmlRoot.classList.remove('dark');
+            themeIcon.textContent = '🌙';
+        }
+        
+        themeToggle.addEventListener('click', () => {
+            if (htmlRoot.classList.contains('dark')) {
+                htmlRoot.classList.remove('dark');
+                themeIcon.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlRoot.classList.add('dark');
+                themeIcon.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>

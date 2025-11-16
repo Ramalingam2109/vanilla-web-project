@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #e3e8e4;
+            --primary-color: #363636;
+            --main-font: "Playfair Display SC", serif;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <nav class="flex justify-around items-center text-center p-2.5 px-4">
+        <div class="logo">
+            <h1 class="text-xl font-bold">Logo</h1>
+        </div>
+        <ul class="hidden md:flex gap-5">
+            <li class="inline"><a href="" class="no-underline p-1.5 text-black hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Furntiure</a></li>
+            <li class="inline"><a href="" class="no-underline p-1.5 text-black hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Project</a></li>
+            <li class="inline"><a href="" class="no-underline p-1.5 text-black hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Product</a></li>
+            <li class="inline"><a href="" class="no-underline p-1.5 text-black hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">About Us </a></li>
+        </ul>
+        <button class="px-8 py-2.5 rounded-full cursor-pointer transition" style="background: var(--primary-color); color: #fff;">Register</button>
+    </nav>
+
+    <header class="min-h-screen flex flex-wrap justify-around items-center px-4">
+        <div class="content-container mb-8 md:mb-0 md:ml-24">
+            <h1 class="text-3xl md:text-6xl font-bold mb-8" style="font-family: var(--main-font); color: rgba(0,0,0,0.3);">
+                The Most <br>
+                <span class="text-black"> Comfortable </span><br>
+                Chair For You
+            </h1>
+            <p class="max-w-md md:max-w-lg leading-6 mb-8 text-sm md:text-base">
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy text ever
+                since the 1500s
+            </p>
+
+            <div class="flex flex-wrap gap-3">
+                <button class="px-8 py-2.5 rounded-full cursor-pointer transition text-white" style="background: var(--primary-color);">Register</button>
+                <button class="px-8 py-2.5 rounded-full cursor-pointer transition border-2 border-solid" style="background: transparent; border-color: var(--primary-color);">Learn More</button>
+            </div>
+        </div>
+        <div class="img-container hidden md:block w-96 h-96 rounded-full" style="background: var(--main-color);">
+            <img src="images/daniil-silantev-1P6AnKDw6S8-unsplash-removebg-preview.png" alt="" class="w-80 h-96 ml-5 mb-10 object-contain" />
+        </div>
+    </header>
+
+    <section class="popularity flex flex-wrap justify-center md:justify-end items-center min-h-screen px-4 py-8 gap-8 md:gap-12">
+        <div class="mr-0 md:mr-20 mb-8 md:mb-0 text-center">
+            <h1 class="text-3xl md:text-5xl text-center mb-2" style="color: #363663; font-family: var(--main-font);">12k+</h1>
+            <p class="text-center" style="color: #363663;">Premium Product</p>
+        </div>
+        <div class="mr-0 md:mr-20 mb-8 md:mb-0 text-center">
+            <h1 class="text-3xl md:text-5xl text-center mb-2" style="color: #363663; font-family: var(--main-font);">21k+</h1>
+            <p class="text-center" style="color: #363663;">Happy Customers</p>
+        </div>
+        <div class="mr-0 md:mr-20 mb-8 md:mb-0 text-center">
+            <h1 class="text-3xl md:text-5xl text-center mb-2" style="color: #363663; font-family: var(--main-font);">28k+</h1>
+            <p class="text-center" style="color: #363663;">Awards Winnings</p>
+        </div>
+    </section>
+
+    <section class="products-container px-4 py-8">
+        <h1 class="products-heading text-center mt-40 mb-20 text-3xl md:text-6xl font-bold" style="color: rgba(0,0,0,0.3); font-family: var(--main-font);">
+            Shop Popular <br>
+            <span class="text-black">Categories</span>
+        </h1>
+
+        <div class="products flex flex-wrap justify-center items-center gap-6 md:gap-8">
+            <div class="product flex flex-col justify-center items-center mt-4">
+                <div class="product-img-layer rounded-t-full p-5" style="background: var(--main-color);">
+                    <div class="w-48 h-48 bg-cover bg-center" style="background-image: url('images/daniil-silantev-1P6AnKDw6S8-unsplash-removebg-preview.png');"></div>
+                </div>
+                <div class="product-content text-white text-center p-7 pb-12" style="background: var(--primary-color);">
+                    <h1 class="product-name font-sans mb-2.5 text-lg">Workshop Chair</h1>
+                    <p class="product-quality text-sm">Indoor Chair</p>
+                </div>
+            </div>
+            <div class="product flex flex-col justify-center items-center mt-4">
+                <div class="product-img-layer rounded-t-full p-5" style="background: var(--main-color);">
+                    <div class="w-48 h-48 bg-cover bg-center" style="background-image: url('images/bruno-emmanuelle--MUoHL1XULM-unsplash-removebg-preview.png');"></div>
+                </div>
+                <div class="product-content text-white text-center p-7 pb-12" style="background: var(--primary-color);">
+                    <h1 class="product-name font-sans mb-2.5 text-lg">Workshop Chair</h1>
+                    <p class="product-quality text-sm">Indoor Chair</p>
+                </div>
+            </div>
+            <div class="product flex flex-col justify-center items-center mt-4">
+                <div class="product-img-layer rounded-t-full p-5" style="background: var(--main-color);">
+                    <div class="w-48 h-48 bg-cover bg-center" style="background-image: url('images/scott-webb-eD853mTbBA0-unsplash-removebg-preview.png');"></div>
+                </div>
+                <div class="product-content text-white text-center p-7 pb-12" style="background: var(--primary-color);">
+                    <h1 class="product-name font-sans mb-2.5 text-lg">Workshop Chair</h1>
+                    <p class="product-quality text-sm">Indoor Chair</p>
+                </div>
+            </div>
+        </div>
+        <div class="b-container text-center mt-8">
+            <button class="border-none bg-transparent text-3xl cursor-pointer mx-5 my-0">&#x2190;</button>
+            <button class="border-none bg-transparent text-3xl cursor-pointer mx-5 my-0">&rarr;</button>
+        </div>
+    </section>
+
+    <section class="why-us flex flex-wrap justify-center md:justify-around items-center mt-40 px-4 py-8">
+        <div class="section-img-container hidden md:block">
+            <div class="img-layer w-96 h-96 rounded-full" style="background: var(--main-color);">
+                <div class="w-96 h-96 bg-cover bg-center rounded-full" style="background-image: url('images/scott-webb-eD853mTbBA0-unsplash-removebg-preview.png');"></div>
+            </div>
+        </div>
+
+        <div class="content-container md:mr-12 text-center md:text-left">
+            <h1 class="why-us-heading text-center mt-40 mb-20 text-3xl md:text-6xl font-bold" style="color: rgba(0,0,0,0.3); font-family: var(--main-font);">
+                Why Choose <span class="text-black"> Us?</span>
+            </h1>
+            <p class="why-us-sub-heading max-w-md md:max-w-lg text-sm md:text-base mb-8">
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy text ever
+                since the 1500s.
+            </p>
+            <div class="cards grid grid-cols-2 gap-4 max-w-md">
+                <div class="card card-fill w-48 h-36 p-5 mt-10 rounded relative" style="background: rgba(227,232,228,0.56);">
+                    <div class="star w-10 h-10 p-4 rounded-full absolute -top-4 -left-2.5 flex justify-center items-center text-base text-white" style="background: var(--primary-color);">&#9733;</div>
+                    <h1 class="card-title text-black font-sans text-base mb-5">Longevity</h1>
+                    <p class="card-info text-gray-500 font-sans text-xs">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+                <div class="card w-48 h-36 p-5 mt-10 rounded border border-gray-200">
+                    <h1 class="card-title text-black font-sans text-base mb-5">Quality</h1>
+                    <p class="card-info text-gray-500 font-sans text-xs">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+                <div class="card w-48 h-36 p-5 mt-10 rounded border border-gray-200">
+                    <h1 class="card-title text-black font-sans text-base mb-5">Heritage</h1>
+                    <p class="card-info text-gray-500 font-sans text-xs">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+                <div class="card card-fill w-48 h-36 p-5 mt-10 rounded relative" style="background: rgba(227,232,228,0.56);">
+                    <div class="star w-10 h-10 p-4 rounded-full absolute -top-4 -left-2.5 flex justify-center items-center text-base text-white" style="background: var(--primary-color);">&#9733;</div>
+                    <h1 class="card-title text-black font-sans text-base mb-5">Community</h1>
+                    <p class="card-info text-gray-500 font-sans text-xs">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features flex flex-wrap min-h-screen mt-40 justify-center md:justify-around items-center px-4 py-8">
+        <div class="content-container max-w-lg text-center md:text-left">
+            <h1 class="features-heading text-center mt-40 mb-20 text-3xl md:text-6xl font-bold" style="color: rgba(0,0,0,0.3); font-family: var(--main-font);">
+                Best <span class="text-black"> Features</span>
+            </h1>
+            <p class="feaures-sub-heading md:mr-20 max-w-md text-sm md:text-base mb-8">
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy text ever
+                since the 1500s.
+            </p>
+            <div class="cards flex flex-wrap gap-4">
+                <div class="card card-fill w-48 h-36 p-5 mt-10 rounded relative" style="background: rgba(227,232,228,0.56);">
+                    <div class="star w-10 h-10 p-4 rounded-full absolute -top-4 -left-2.5 flex justify-center items-center text-base text-white" style="background: var(--primary-color);">&#9733;</div>
+                    <h1 class="text-base font-bold mb-2">Dilvery</h1>
+                    <p class="text-xs text-gray-600">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+                <div class="card card-fill w-48 h-36 p-5 mt-10 rounded relative" style="background: rgba(227,232,228,0.56);">
+                    <div class="star w-10 h-10 p-4 rounded-full absolute -top-4 -left-2.5 flex justify-center items-center text-base text-white" style="background: var(--primary-color);">&#9733;</div>
+                    <h1 class="text-base font-bold mb-2">Gurantee</h1>
+                    <p class="text-xs text-gray-600">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+                <div class="card card-fill w-48 h-36 p-5 mt-10 rounded relative" style="background: rgba(227,232,228,0.56);">
+                    <div class="star w-10 h-10 p-4 rounded-full absolute -top-4 -left-2.5 flex justify-center items-center text-base text-white" style="background: var(--primary-color);">&#9733;</div>
+                    <h1 class="text-base font-bold mb-2">Free Repair</h1>
+                    <p class="text-xs text-gray-600">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="img-container d-none hidden md:block">
+            <img src="images/bruno-emmanuelle--MUoHL1XULM-unsplash-removebg-preview.png" alt="" class="w-96 h-96 object-contain" />
+        </div>
+    </section>
+
+    <footer class="min-h-[50vh] flex flex-wrap items-center justify-center md:justify-around bg-gray-800 mt-40 text-white px-4 py-8 gap-8">
+        <div class="logo-container max-w-md mb-8 md:mb-0">
+            <h1 class="text-3xl md:text-6xl mb-5" style="font-family: var(--main-font);">Logo</h1>
+            <p class="max-w-md leading-6 text-sm md:text-base">
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy text ever
+                since the 1500s.
+            </p>
+        </div>
+        <div class="about-company flex flex-wrap justify-center items-center gap-10">
+            <div class="container font-sans mr-10 mt-5 font-normal">
+                <h1 class="text-lg font-bold mb-2">About</h1>
+                <p class="mt-1.5 text-sm">News & Blog</p>
+                <p class="mt-1.5 text-sm">Features</p>
+                <p class="mt-1.5 text-sm">About Us</p>
+            </div>
+            <div class="container font-sans mr-10 mt-5 font-normal">
+                <h1 class="text-lg font-bold mb-2">Company</h1>
+                <p class="mt-1.5 text-sm">How We Work?</p>
+                <p class="mt-1.5 text-sm">Capital</p>
+                <p class="mt-1.5 text-sm">Security</p>
+            </div>
+            <div class="container font-sans mr-10 mt-5 font-normal">
+                <h1 class="text-lg font-bold mb-2">Support</h1>
+                <p class="mt-1.5 text-sm">FAQs</p>
+                <p class="mt-1.5 text-sm">Support</p>
+                <p class="mt-1.5 text-sm">Contact Us</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #deab5f;
+            --primary-color: #312e2e;
+        }
+    </style>
+</head>
+<body class="bg-gray-950">
+    <nav class="flex justify-around items-center text-white pt-4 pb-4 px-4">
+        <h1 class="text-xl font-bold">Logo</h1>
+        <ul class="hidden md:flex gap-8">
+            <li class="inline"><a href="" class="no-underline text-white hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Home</a></li>
+            <li class="inline"><a href="" class="no-underline text-white hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">About</a></li>
+            <li class="inline"><a href="" class="no-underline text-white hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Menu</a></li>
+            <li class="inline"><a href="" class="no-underline text-white hover:border-b-2 hover:border-solid transition" style="border-color: var(--primary-color);">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="header relative flex flex-col justify-center items-center text-white text-center min-h-screen bg-cover bg-center" style="background-image: url('images/pexels-nao-triponez-129207.jpg'); font-family: 'Playfair Display SC', serif;">
+        <h1 class="absolute top-20 md:top-28 text-4xl md:text-6xl font-normal px-4" style="word-spacing: 10px;">START YOUR DAY</h1>
+        <h1 class="absolute bottom-20 md:bottom-32 text-4xl md:text-6xl font-normal px-4 -mb-10">WITH OUR COFFEE</h1>
+        <button class="absolute bottom-8 md:bottom-8 transform translate-y-16 px-8 py-3 cursor-pointer transition" style="background: var(--main-color);">Shop Now</button>
+    </section>
+
+    <section id="our-story" class="min-h-screen mt-[15%] flex flex-wrap justify-center md:justify-around items-center px-4 py-8">
+        <div class="img-container mb-8 md:mb-0">
+            <div class="w-64 h-64 md:w-96 md:h-96 bg-cover bg-center mx-auto" style="background-image: url('images/pexels-chitokan-2183027-removebg-preview.png');"></div>
+        </div>
+
+        <div class="section-content max-w-lg mb-8 md:mb-0 text-center md:text-left">
+            <div class="title-style flex flex-col md:flex-row items-center md:items-center justify-center md:justify-start mb-4">
+                <span class="hidden md:block w-24 h-0.5 bg-white" style="transform: translateX(-120px); margin-right: -128px;"></span>
+                <h1 class="text-4xl md:text-6xl text-white font-bold" style="font-family: 'Playfair Display', serif;" id="title-text">Our Story</h1>
+            </div>
+            <p class="max-w-md md:max-w-lg text-white leading-5 my-5 text-sm md:text-base">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, ipsa
+                aperiam maxime, repudiandae atque illo pariatur adipisci recusandae
+                placeat numquam delectus ratione eveniet. Laborum delectus quae
+                accusamus mollitia quam impedit tempore! Explicabo nisi exercitationem
+                et non quasi cumque? Et sapiente sed possimus! Molestiae architecto
+                ipsa, optio exercitationem iste esse provident!
+            </p>
+            <button class="px-8 py-3 cursor-pointer transition" style="background: var(--main-color);">Learn More</button>
+        </div>
+    </section>
+
+    <section class="cofee-container flex flex-wrap justify-center md:justify-around items-center mt-40 px-4 py-8">
+        <div class="content-section max-w-lg mb-8 md:mb-0">
+            <div class="title-style">
+                <h1 class="text-3xl md:text-5xl text-white font-normal mb-5" style="font-family: 'Playfair Display SC', serif;">
+                    Perfect Place <br>
+                    To Enjoy Your <br>
+                    Coffee
+                </h1>
+            </div>
+            <p class="max-w-md md:max-w-lg mt-5 text-white text-sm md:text-base">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Necessitatibus eveniet sed, quo, ea in nihil, quaerat voluptas debitis
+                aliquid voluptatum ipsa! Nobis expedita blanditiis earum?
+            </p>
+            <button class="mt-5 px-8 py-3 cursor-pointer transition" style="background: var(--main-color);">Learn More</button>
+        </div>
+        <section class="img-container mt-12 md:mt-0">
+            <img src="images/2.png" alt="img-2" class="w-64 h-64 md:w-96 md:h-96 object-contain">
+        </section>
+    </section>
+
+    <section class="products mt-20 px-4 py-8">
+        <h1 class="title title-three text-4xl md:text-6xl text-center md:mx-40 mb-20" style="font-family: 'Playfair Display SC', serif; color: var(--main-color);">Products</h1>
+        <section class="cards flex flex-wrap justify-around items-center gap-8">
+            <!-- Card 1 -->
+            <div class="card border-2 border-solid p-5 h-96 w-72 flex flex-col justify-around items-center rounded relative mb-16" style="border-color: var(--main-color);">
+                <div class="card-img absolute -top-16 w-24 h-24 bg-cover bg-center" style="background-image: url('images/1.png');"></div>
+                <div class="card-title text-white mt-12" style="font-family: sans-serif;">
+                    <h1 class="text-xl font-bold">Mocha</h1>
+                </div>
+                <div class="items text-white">
+                    <p class="my-5" style="font-family: sans-serif;">Espresso</p>
+                    <p class="my-5" style="font-family: sans-serif;">Chocolate</p>
+                    <p class="my-5" style="font-family: sans-serif;">Streamed Milk</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card border-2 border-solid p-5 h-96 w-72 flex flex-col justify-around items-center rounded relative mb-16" style="border-color: var(--main-color);">
+                <div class="card-img absolute -top-16 w-24 h-24 bg-cover bg-center" style="background-image: url('images/2.png');"></div>
+                <div class="card-title text-white mt-12" style="font-family: sans-serif;">
+                    <h1 class="text-xl font-bold">Mocha</h1>
+                </div>
+                <div class="items text-white">
+                    <p class="my-5" style="font-family: sans-serif;">Espresso</p>
+                    <p class="my-5" style="font-family: sans-serif;">Chocolate</p>
+                    <p class="my-5" style="font-family: sans-serif;">Streamed Milk</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card border-2 border-solid p-5 h-96 w-72 flex flex-col justify-around items-center rounded relative mb-16" style="border-color: var(--main-color);">
+                <div class="card-img absolute -top-16 w-24 h-24 bg-cover bg-center" style="background-image: url('images/3.png');"></div>
+                <div class="card-title text-white mt-12" style="font-family: sans-serif;">
+                    <h1 class="text-xl font-bold">Mocha</h1>
+                </div>
+                <div class="items text-white">
+                    <p class="my-5" style="font-family: sans-serif;">Espresso</p>
+                    <p class="my-5" style="font-family: sans-serif;">Chocolate</p>
+                    <p class="my-5" style="font-family: sans-serif;">Streamed Milk</p>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <footer class="min-h-[50vh] flex flex-wrap items-center justify-center text-white px-4 py-8" style="font-family: sans-serif;">
+        <div class="container max-w-xs m-5 text-center">
+            <h1 class="heading-info text-xl md:text-2xl mb-4" style="color: var(--main-color);">About <span class="text-white">Us</span></h1>
+            <p class="text-sm md:text-base">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam et
+                quis aperiam earum exercitationem, vel illum rerum odit magnam
+                quibusdam esse excepturi cupiditate beatae culpa.
+            </p>
+        </div>
+        <div class="container max-w-xs m-5 text-center">
+            <h1 class="heading-info text-xl md:text-2xl mb-4" style="color: var(--main-color);">Contact <span class="text-white">Us</span></h1>
+            <p class="text-sm md:text-base">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam et
+                quis aperiam earum exercitationem, vel illum rerum odit magnam
+                quibusdam esse excepturi cupiditate beatae culpa.
+            </p>
+        </div>
+        <div class="container max-w-xs m-5 text-center">
+            <h1 class="heading-info text-xl md:text-2xl mb-4" style="color: var(--main-color);">Opening <span class="text-white">Hours</span></h1>
+            <p class="text-sm md:text-base">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam et
+                quis aperiam earum exercitationem, vel illum rerum odit magnam
+                quibusdam esse excepturi cupiditate beatae culpa.
+            </p>
+        </div>
+        <p class="para w-full text-center mt-8 text-sm md:text-base" style="font-family: sans-serif; color: #fff;">
+            CopyWright @2024 Tutored by <span style="color: var(--main-color);">Huxn Webdevv</span> done by |
+            <span style="color: var(--main-color);">Ramalingam</span>
+        </p>
+    </footer>
+    
+    <style>
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+                position: static;
+            }
+            .header button {
+                position: static;
+                margin-top: 20px;
+            }
+            #our-story .title-style h1 {
+                transform: translateX(0);
+            }
+            #our-story .title-style span {
+                display: none;
+            }
+            #our-story {
+                text-align: center;
+            }
+            .content-section {
+                text-align: center;
+            }
+        }
+    </style>
+</body>
+</html>
+
+

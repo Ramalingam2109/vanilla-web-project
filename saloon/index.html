@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saloon Elite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #37132d;
+            --main-font: "Playfair Display", serif;
+            --secondary-font: "Roboto", sans-serif;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <nav class="nav mt-12 flex justify-around items-center p-8 px-4">
+        <h1 class="logo text-2xl font-bold" style="font-family: var(--main-font);">Barber</h1>
+        <ul class="hidden md:flex gap-5">
+            <li class="list-none inline"><a href="" class="no-underline m-2.5 text-black hover:bg-black hover:rounded-b-lg hover:text-white transition" style="font-family: var(--secondary-font); color: var(--main-color); padding: 10px 20px;">Home </a></li>
+            <li class="list-none inline"><a href="" class="no-underline m-2.5 text-black hover:bg-black hover:rounded-b-lg hover:text-white transition" style="font-family: var(--secondary-font); color: var(--main-color); padding: 10px 20px;">About <span>Us</span></a></li>
+            <li class="list-none inline"><a href="" class="no-underline m-2.5 text-black hover:bg-black hover:rounded-b-lg hover:text-white transition" style="font-family: var(--secondary-font); color: var(--main-color); padding: 10px 20px;">Experiences</a></li>
+            <li class="list-none inline"><a href="" class="no-underline m-2.5 text-black hover:bg-black hover:rounded-b-lg hover:text-white transition" style="font-family: var(--secondary-font); color: var(--main-color); padding: 10px 20px;">Services </a></li>
+        </ul>
+    </nav>
+
+    <section class="content-container flex flex-wrap justify-center items-center min-h-[80vh] px-4">
+        <section class="header-content flex flex-col justify-center w-full md:w-2/5 mb-8 md:mb-0">
+            <h1 class="header-heading text-4xl md:text-6xl mb-5" style="font-family: var(--secondary-font); color: rgb(82, 82, 82); width: 70%;">
+                THE <br>
+                BARBERS
+            </h1>
+            <p class="header-sub-heading m-5 max-w-md text-sm md:text-base" style="font-family: var(--secondary-font); color: rgb(82, 82, 82);">
+                Barber is a person who occupation is mainly to cut dress groom style
+                and shave men's and boy's hair
+            </p>
+            <div class="btn-container mt-8">
+                <a href="#" class="main-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+            </div>
+        </section>
+
+        <section class="header-img-container w-full md:w-3/10 min-h-[50vh] relative hidden md:block">
+            <img src="images/jakob-owens-lkMJcGDZLVs-unsplash.jpg" alt="" class="header-img absolute left-40 top-32 w-48 h-72 object-cover" />
+            <img src="images/stephan-louis-L3s5QySz5UM-unsplash.jpg" alt="" class="header-img absolute left-12 top-32 w-48 h-72 object-cover" />
+        </section>
+    </section>
+
+    <section class="experience min-h-screen md:min-h-[90vh] ml-0 md:ml-20 flex flex-wrap justify-center md:justify-start items-center mt-20 md:mt-40 px-4 py-8">
+        <div class="experience-content mb-8 md:mb-0">
+            <h2 class="grey-heading text-2xl md:text-4xl mb-4 text-gray-600" style="font-family: var(--main-font);">30 years</h2>
+            <h1 class="header-heading experience-heading text-4xl md:text-6xl mb-5" style="font-family: var(--main-font);">Experience</h1>
+            <p class="header-sub-heading experience-sub-heading max-w-md m-0 mb-8 text-sm md:text-base" style="font-family: var(--secondary-font); color: rgb(82, 82, 82);">
+                Barber is a person who occupation is mainly to cut dress groom style
+                and shave men's and boy's hair
+            </p>
+            <div class="btn-container mt-8">
+                <a href="#" class="main-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+            </div>
+        </div>
+        <div class="img-container experinece-img bg-cover bg-center w-72 h-80 md:w-96 md:h-[28rem] mr-0 md:mr-12" style="background-image: url('images/eugene-chystiakov-taZSJ6xmt48-unsplash.jpg');"></div>
+    </section>
+
+    <section class="hero min-h-screen flex justify-center items-center px-4 py-8">
+        <div class="hero-container w-full md:w-[70%] flex flex-wrap justify-center items-center gap-8">
+            <div class="hero-img-container bg-cover bg-center w-72 h-96 hidden md:block" style="background-image: url('images/albert-dera-ILip77SbmOE-unsplash.jpg');"></div>
+            <div class="hero-content ml-0 md:ml-24 text-center md:text-left">
+                <h1 class="header-heading hero-heading text-4xl md:text-6xl mb-5" style="font-family: var(--main-font);">
+                    Meet<br>
+                    Our Hero
+                </h1>
+                <p class="header-sub-heading hero-sub-heading max-w-md mb-8 text-sm md:text-base" style="font-family: var(--secondary-font); color: rgb(82, 82, 82);">
+                    Barber is a person who occupation is mainly to cut dress groom style
+                    and shave men's and boy's hair.
+                </p>
+                <div class="btn-container">
+                    <a href="" class="main-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services mt-20 md:mt-40 px-4 py-8">
+        <h2 class="grey-heading services-grey-heading m-0 mb-5 ml-0 md:ml-20 text-2xl md:text-4xl text-gray-600 text-center md:text-left" style="font-family: var(--main-font);">Top Quality</h2>
+        <h1 class="header-heading services-heading ml-0 md:ml-20 mb-5 text-4xl md:text-6xl text-center md:text-left" style="font-family: var(--main-font);">SERVICES</h1>
+        <div class="cards flex flex-wrap justify-center items-center gap-6 md:gap-8">
+            <div class="card w-72 h-96 relative shadow-lg m-5">
+                <div class="card-img img-one absolute top-0 left-0 w-full h-48 bg-cover bg-top" style="background-image: url('images/john-arano-CCTCHXEsan8-unsplash.jpg');"></div>
+                <div class="card-content transform translate-y-48 text-center m-2.5">
+                    <h1 class="card-title font-sans font-normal mb-5 text-black text-lg">Hair Cutting</h1>
+                    <p class="card-info font-sans my-7 mx-5 text-sm" style="color: rgb(109, 109, 109); font-family: var(--secondary-font);">
+                        Barber is a person who occupation is mainly to cut dress groom
+                        style
+                    </p>
+                    <a href="" class="main-btn card-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white mt-4 transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+                </div>
+            </div>
+            <div class="card w-72 h-96 relative shadow-lg m-5">
+                <div class="card-img img-two absolute top-0 left-0 w-full h-48 bg-cover bg-top" style="background-image: url('images/allef-vinicius-IvQeAVeJULw-unsplash.jpg');"></div>
+                <div class="card-content transform translate-y-48 text-center m-2.5">
+                    <h1 class="card-title font-sans font-normal mb-5 text-black text-lg">Beard Triming</h1>
+                    <p class="card-info font-sans my-7 mx-5 text-sm" style="color: rgb(109, 109, 109); font-family: var(--secondary-font);">
+                        Barber is a person who occupation is mainly to cut dress groom
+                        style
+                    </p>
+                    <a href="" class="main-btn card-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white mt-4 transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+                </div>
+            </div>
+            <div class="card w-72 h-96 relative shadow-lg m-5">
+                <div class="card-img img-three absolute top-0 left-0 w-full h-48 bg-cover bg-top" style="background-image: url('images/christoffer-engstrom-1ouGlRChSbY-unsplash.jpg');"></div>
+                <div class="card-content transform translate-y-48 text-center m-2.5">
+                    <h1 class="card-title font-sans font-normal mb-5 text-black text-lg">Smooth Shave</h1>
+                    <p class="card-info font-sans my-7 mx-5 text-sm" style="color: rgb(109, 109, 109); font-family: var(--secondary-font);">
+                        Barber is a person who occupation is mainly to cut dress groom
+                        style
+                    </p>
+                    <a href="" class="main-btn card-btn px-5 py-2.5 no-underline inline-block rounded-2xl text-white mt-4 transition" style="background: var(--main-color); font-family: var(--secondary-font);">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer min-h-[25vh] flex flex-wrap justify-center md:justify-around items-center bg-gray-900 mt-20 md:mt-30 text-white px-4 py-8 gap-4 md:gap-0">
+        <div class="footer-card items-center">
+            <h1 class="footer-card-title mb-2.5 text-lg" style="font-family: var(--secondary-font);">About</h1>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">General Info</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Traiffs</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">FAQ</p>
+        </div>
+        <div class="footer-card items-center">
+            <h1 class="footer-card-title mb-2.5 text-lg" style="font-family: var(--secondary-font);">Legal</h1>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Privacy Policy</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Tearms of Use</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Payments</p>
+        </div>
+        <div class="footer-card items-center">
+            <h1 class="footer-card-title mb-2.5 text-lg" style="font-family: var(--secondary-font);">Contact</h1>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Twitter</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Instagram</p>
+            <p class="footer-card-info leading-8 text-sm" style="font-family: var(--secondary-font);">Facebook</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+
